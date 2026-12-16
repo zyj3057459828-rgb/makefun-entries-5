@@ -1,2 +1,2 @@
-ENTRY = "We're on it, coffee's on, and your data is safe - updates every 15 minutes."
+ENTRY = "I hit snooze to negotiate with Monday, and Monday demanded nine more minutes."
 print(ENTRY)
