@@ -1,2 +1,2 @@
-ENTRY = "Toast bread, spread thick peanut butter, crown with banana slices: warm, sweet, salty, done in two minutes with exactly three ingredients."
+ENTRY = "3 AM. bowl status: tragic. I have knocked one (1) cup off the counter as a formal complaint."
 print(ENTRY)
